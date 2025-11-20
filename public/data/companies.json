@@ -1,0 +1,74 @@
+[
+   {
+"id": 1,
+"name": "Atlas Solutions",
+"industry": "Software",
+"location": "Bengaluru, India",
+"employees": 120,
+"website": "https://atlas.example.com",
+"founded": 2016
+},
+{
+"id": 2,
+"name": "GreenLeaf Foods",
+"industry": "Food & Beverage",
+"location": "Pune, India",
+"employees": 55,
+"website": "https://greenleaf.example.com",
+"founded": 2010
+},
+{
+"id": 3,
+"name": "Nimbus AI",
+"industry": "Artificial Intelligence",
+"location": "Hyderabad, India",
+"employees": 230,
+"website": "https://nimbus.example.com",
+"founded": 2018
+},
+{
+"id": 4,
+"name": "AquaTech",
+"industry": "Environmental",
+"location": "Mumbai, India",
+"employees": 40,
+"website": "https://aquatech.example.com",
+"founded": 2012
+},
+{
+"id": 5,
+"name": "FinWave",
+"industry": "Fintech",
+"location": "Gurugram, India",
+"employees": 95,
+"website": "https://finwave.example.com",
+"founded": 2014
+},
+{
+"id": 6,
+"name": "EduSphere",
+"industry": "EdTech",
+"location": "Bengaluru, India",
+"employees": 60,
+"website": "https://edusphere.example.com",
+"founded": 2017
+},
+{
+"id": 7,
+"name": "Transportify",
+"industry": "Logistics",
+"location": "Delhi, India",
+"employees": 150,
+"website": "https://transportify.example.com",
+"founded": 2011
+},
+{
+"id": 8,
+"name": "MediCore",
+"industry": "Healthcare",
+"location": "Chennai, India",
+"employees": 300,
+"website": "https://medicore.example.com",
+"founded": 2005
+}
+]
