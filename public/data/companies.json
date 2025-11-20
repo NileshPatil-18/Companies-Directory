@@ -1,74 +1,380 @@
-[
-   {
-"id": 1,
-"name": "Atlas Solutions",
-"industry": "Software",
-"location": "Bengaluru, India",
-"employees": 120,
-"website": "https://atlas.example.com",
-"founded": 2016
-},
-{
-"id": 2,
-"name": "GreenLeaf Foods",
-"industry": "Food & Beverage",
-"location": "Pune, India",
-"employees": 55,
-"website": "https://greenleaf.example.com",
-"founded": 2010
-},
-{
-"id": 3,
-"name": "Nimbus AI",
-"industry": "Artificial Intelligence",
-"location": "Hyderabad, India",
-"employees": 230,
-"website": "https://nimbus.example.com",
-"founded": 2018
-},
-{
-"id": 4,
-"name": "AquaTech",
-"industry": "Environmental",
-"location": "Mumbai, India",
-"employees": 40,
-"website": "https://aquatech.example.com",
-"founded": 2012
-},
-{
-"id": 5,
-"name": "FinWave",
-"industry": "Fintech",
-"location": "Gurugram, India",
-"employees": 95,
-"website": "https://finwave.example.com",
-"founded": 2014
-},
-{
-"id": 6,
-"name": "EduSphere",
-"industry": "EdTech",
-"location": "Bengaluru, India",
-"employees": 60,
-"website": "https://edusphere.example.com",
-"founded": 2017
-},
-{
-"id": 7,
-"name": "Transportify",
-"industry": "Logistics",
-"location": "Delhi, India",
-"employees": 150,
-"website": "https://transportify.example.com",
-"founded": 2011
-},
-{
-"id": 8,
-"name": "MediCore",
-"industry": "Healthcare",
-"location": "Chennai, India",
-"employees": 300,
-"website": "https://medicore.example.com",
-"founded": 2005
-}
+ [
+  {
+    "id": 1,
+    "name": "Atlas Solutions",
+    "industry": "Software",
+    "location": "Bengaluru, India",
+    "employees": 120,
+    "website": "https://atlas.example.com",
+    "founded": 2016
+  },
+  {
+    "id": 2,
+    "name": "NovaTech Labs",
+    "industry": "AI & ML",
+    "location": "San Francisco, USA",
+    "employees": 300,
+    "website": "https://novatech.example.com",
+    "founded": 2014
+  },
+  {
+    "id": 3,
+    "name": "BlueOcean Retail",
+    "industry": "E-Commerce",
+    "location": "Delhi, India",
+    "employees": 500,
+    "website": "https://blueocean.example.com",
+    "founded": 2012
+  },
+  {
+    "id": 4,
+    "name": "Zenith Motors",
+    "industry": "Automobile",
+    "location": "Tokyo, Japan",
+    "employees": 15000,
+    "website": "https://zenithmotors.example.com",
+    "founded": 1998
+  },
+  {
+    "id": 5,
+    "name": "SilverLine Finance",
+    "industry": "Fintech",
+    "location": "London, UK",
+    "employees": 800,
+    "website": "https://silverline.example.com",
+    "founded": 2009
+  },
+  {
+    "id": 6,
+    "name": "GlobalMed Health",
+    "industry": "Healthcare",
+    "location": "New York, USA",
+    "employees": 2000,
+    "website": "https://globalmed.example.com",
+    "founded": 2001
+  },
+  {
+    "id": 7,
+    "name": "Astra Innovations",
+    "industry": "Technology",
+    "location": "Berlin, Germany",
+    "employees": 450,
+    "website": "https://astrainno.example.com",
+    "founded": 2010
+  },
+  {
+    "id": 8,
+    "name": "EverGreen Energy",
+    "industry": "Renewable Energy",
+    "location": "Oslo, Norway",
+    "employees": 1200,
+    "website": "https://evergreen.example.com",
+    "founded": 2005
+  },
+  {
+    "id": 9,
+    "name": "PrimeFoods Corp",
+    "industry": "Food & Beverages",
+    "location": "Paris, France",
+    "employees": 650,
+    "website": "https://primefoods.example.com",
+    "founded": 1995
+  },
+  {
+    "id": 10,
+    "name": "SkyNet Telecom",
+    "industry": "Telecommunications",
+    "location": "Seoul, South Korea",
+    "employees": 9000,
+    "website": "https://skynet.example.com",
+    "founded": 1988
+  },
+  {
+    "id": 11,
+    "name": "Apex CyberSystems",
+    "industry": "Cybersecurity",
+    "location": "Tel Aviv, Israel",
+    "employees": 300,
+    "website": "https://apexcyber.example.com",
+    "founded": 2015
+  },
+  {
+    "id": 12,
+    "name": "ClearView Analytics",
+    "industry": "Data Analytics",
+    "location": "Toronto, Canada",
+    "employees": 150,
+    "website": "https://clearview.example.com",
+    "founded": 2017
+  },
+  {
+    "id": 13,
+    "name": "Rapid Logistics",
+    "industry": "Logistics",
+    "location": "Mumbai, India",
+    "employees": 4000,
+    "website": "https://rapidlogistics.example.com",
+    "founded": 2003
+  },
+  {
+    "id": 14,
+    "name": "GreenLeaf Organics",
+    "industry": "Agriculture",
+    "location": "Nairobi, Kenya",
+    "employees": 500,
+    "website": "https://greenleaf.example.com",
+    "founded": 2011
+  },
+  {
+    "id": 15,
+    "name": "CrystalSoft ERP",
+    "industry": "Software",
+    "location": "Hyderabad, India",
+    "employees": 700,
+    "website": "https://crystalsoft.example.com",
+    "founded": 2013
+  },
+  {
+    "id": 16,
+    "name": "UrbanRide Mobility",
+    "industry": "Transportation",
+    "location": "Bangkok, Thailand",
+    "employees": 350,
+    "website": "https://urbanride.example.com",
+    "founded": 2018
+  },
+  {
+    "id": 17,
+    "name": "NextGen Robotics",
+    "industry": "Robotics",
+    "location": "Shenzhen, China",
+    "employees": 2600,
+    "website": "https://nextgenrobo.example.com",
+    "founded": 2007
+  },
+  {
+    "id": 18,
+    "name": "BrightPath Education",
+    "industry": "EdTech",
+    "location": "Sydney, Australia",
+    "employees": 220,
+    "website": "https://brightpath.example.com",
+    "founded": 2019
+  },
+  {
+    "id": 19,
+    "name": "AeroSpace Dynamics",
+    "industry": "Aerospace",
+    "location": "Moscow, Russia",
+    "employees": 5000,
+    "website": "https://aerodynamics.example.com",
+    "founded": 1980
+  },
+  {
+    "id": 20,
+    "name": "OceanWave Travels",
+    "industry": "Travel & Tourism",
+    "location": "Goa, India",
+    "employees": 180,
+    "website": "https://oceanwave.example.com",
+    "founded": 2014
+  },
+  {
+    "id": 21,
+    "name": "MintCloud SaaS",
+    "industry": "Cloud Software",
+    "location": "Austin, USA",
+    "employees": 320,
+    "website": "https://mintcloud.example.com",
+    "founded": 2016
+  },
+  {
+    "id": 22,
+    "name": "FarmTech Seeds",
+    "industry": "AgriTech",
+    "location": "Pune, India",
+    "employees": 210,
+    "website": "https://farmtech.example.com",
+    "founded": 2012
+  },
+  {
+    "id": 23,
+    "name": "PolarBear IceCream",
+    "industry": "Food",
+    "location": "Copenhagen, Denmark",
+    "employees": 140,
+    "website": "https://polarbear.example.com",
+    "founded": 1985
+  },
+  {
+    "id": 24,
+    "name": "MegaBuild Constructions",
+    "industry": "Construction",
+    "location": "Dubai, UAE",
+    "employees": 6000,
+    "website": "https://megabuild.example.com",
+    "founded": 1999
+  },
+  {
+    "id": 25,
+    "name": "EcoDrop Recycling",
+    "industry": "Recycling",
+    "location": "Amsterdam, Netherlands",
+    "employees": 500,
+    "website": "https://ecodrop.example.com",
+    "founded": 2010
+  },
+  {
+    "id": 26,
+    "name": "BrightSky Solar",
+    "industry": "Solar Energy",
+    "location": "Ahmedabad, India",
+    "employees": 350,
+    "website": "https://brightsky.example.com",
+    "founded": 2013
+  },
+  {
+    "id": 27,
+    "name": "CryptoSphere Exchange",
+    "industry": "Cryptocurrency",
+    "location": "Singapore",
+    "employees": 1200,
+    "website": "https://cryptosphere.example.com",
+    "founded": 2017
+  },
+  {
+    "id": 28,
+    "name": "FineArts Studios",
+    "industry": "Media & Arts",
+    "location": "Rome, Italy",
+    "employees": 90,
+    "website": "https://finearts.example.com",
+    "founded": 1990
+  },
+  {
+    "id": 29,
+    "name": "NeuroLink Research",
+    "industry": "Biotech",
+    "location": "Zurich, Switzerland",
+    "employees": 420,
+    "website": "https://neurolink.example.com",
+    "founded": 2008
+  },
+  {
+    "id": 30,
+    "name": "SilverStar Hotels",
+    "industry": "Hospitality",
+    "location": "Goa, India",
+    "employees": 800,
+    "website": "https://silverstar.example.com",
+    "founded": 2005
+  },
+  {
+    "id": 31,
+    "name": "BlueLine Aviation",
+    "industry": "Aviation",
+    "location": "Doha, Qatar",
+    "employees": 3000,
+    "website": "https://bluelineaviation.example.com",
+    "founded": 1997
+  },
+  {
+    "id": 32,
+    "name": "TechNest Innovations",
+    "industry": "IT Services",
+    "location": "Chennai, India",
+    "employees": 750,
+    "website": "https://technest.example.com",
+    "founded": 2011
+  },
+  {
+    "id": 33,
+    "name": "RapidPay Wallet",
+    "industry": "Fintech",
+    "location": "Jakarta, Indonesia",
+    "employees": 420,
+    "website": "https://rapidpay.example.com",
+    "founded": 2018
+  },
+  {
+    "id": 34,
+    "name": "UrbanTech Interiors",
+    "industry": "Interior Design",
+    "location": "Cape Town, South Africa",
+    "employees": 60,
+    "website": "https://urbantech.example.com",
+    "founded": 2014
+  },
+  {
+    "id": 35,
+    "name": "RoyalPet Foods",
+    "industry": "Pet Food",
+    "location": "Melbourne, Australia",
+    "employees": 150,
+    "website": "https://royalpet.example.com",
+    "founded": 2002
+  },
+  {
+    "id": 36,
+    "name": "MediCore Devices",
+    "industry": "Medical Devices",
+    "location": "Boston, USA",
+    "employees": 2000,
+    "website": "https://medicore.example.com",
+    "founded": 1994
+  },
+  {
+    "id": 37,
+    "name": "HoloVision AR",
+    "industry": "Augmented Reality",
+    "location": "Los Angeles, USA",
+    "employees": 310,
+    "website": "https://holovision.example.com",
+    "founded": 2016
+  },
+  {
+    "id": 38,
+    "name": "BrightKart Supermarket",
+    "industry": "Retail",
+    "location": "Delhi, India",
+    "employees": 2000,
+    "website": "https://brightkart.example.com",
+    "founded": 2010
+  },
+  {
+    "id": 39,
+    "name": "CloudSphere Networks",
+    "industry": "Cloud Infrastructure",
+    "location": "Dublin, Ireland",
+    "employees": 850,
+    "website": "https://cloudsphere.example.com",
+    "founded": 2013
+  },
+  {
+    "id": 40,
+    "name": "Sunrise Motors",
+    "industry": "Automobile",
+    "location": "Detroit, USA",
+    "employees": 12000,
+    "website": "https://sunrisemotors.example.com",
+    "founded": 1950
+  },
+  {
+    "id": 41,
+    "name": "MetroTech Media",
+    "industry": "Media",
+    "location": "New Delhi, India",
+    "employees": 400,
+    "website": "https://metrotech.example.com",
+    "founded": 2001
+  },
+  {
+    "id": 42,
+    "name": "Omega Pharmaceuticals",
+    "industry": "Pharma",
+    "location": "Hyderabad, India",
+    "employees": 3500,
+    "website": "https://omegapharma.example.com",
+    "founded": 1989
+  }
 ]

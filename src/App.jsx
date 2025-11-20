@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import Filters from './Filters'
-import CompanyList from './CompanyList'
-
+import Filters from './components/Filters'
+import CompanyList from './components/CompanyList'
 export default function App() {
   const [companies, setCompanies] = useState([])
   const [loading, setLoading] = useState(true)
